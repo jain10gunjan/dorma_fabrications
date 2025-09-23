@@ -23,9 +23,9 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" data-testid="link-home">
             <div className="flex items-center space-x-2">
-              <img src="/logo2.png" alt="Doma Fabrications logo" className="w-24 h-16 object-contain" />
+              <img src="/logo2.png" alt="Doma Fabricators logo" className="w-24 h-16 object-contain" />
               <span className="text-2xl font-bold text-foreground">
-                Doma Fabrications
+                Doma Fabricators
               </span>
             </div>
           </Link>

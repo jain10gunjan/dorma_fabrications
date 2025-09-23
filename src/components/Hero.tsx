@@ -25,7 +25,7 @@ export default function Hero() {
             </h1>
             
             <p className="text-xl text-primary-foreground/90 mb-8 max-w-2xl">
-              Doma Fabrications delivers uncompromising quality in industrial 
+              Doma Fabricators delivers uncompromising quality in industrial 
               steel fabrication, equipment erection, and structural engineering 
               with over two decades of expertise.
             </p>

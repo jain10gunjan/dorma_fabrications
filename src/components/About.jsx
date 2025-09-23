@@ -34,7 +34,7 @@ export default function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <Badge variant="outline" className="mb-4">About Doma Fabrications</Badge>
+          <Badge variant="outline" className="mb-4">About Doma Fabricators</Badge>
           <h2 className="text-4xl font-bold text-foreground mb-4">
             Two Decades of Engineering Excellence
           </h2>
@@ -50,7 +50,7 @@ export default function About() {
             <h3 className="text-3xl font-bold text-foreground mb-6">Our Story</h3>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Doma Fabrications was established with a vision to become the 
+                Doma Fabricators was established with a vision to become the 
                 leading provider of precision industrial fabrication services. 
                 Our journey began with a commitment to quality, safety, and 
                 customer satisfaction that continues to drive us today.
