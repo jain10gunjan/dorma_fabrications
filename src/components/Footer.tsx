@@ -30,7 +30,7 @@ export default function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <Settings2 className="w-6 h-6 text-primary" />
-              <span className="text-lg font-bold text-foreground">Dorma Fabrications</span>
+              <span className="text-lg font-bold text-foreground">Doma Fabrications</span>
             </div>
             <p className="text-sm text-muted-foreground">
               Leading provider of precision industrial fabrication services with over 
@@ -134,7 +134,7 @@ export default function Footer() {
               
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-primary shrink-0" />
-                <span className="text-sm text-muted-foreground">info@dormafabrications.com</span>
+                <span className="text-sm text-muted-foreground">info@domafabrications.com</span>
               </div>
             </div>
 
@@ -155,7 +155,7 @@ export default function Footer() {
         <div className="py-6 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground">
-              © {currentYear} Dorma Fabrications. All rights reserved.
+              © {currentYear} Doma Fabrications. All rights reserved.
             </p>
             <div className="flex space-x-6">
               <Link href="/privacy" data-testid="footer-link-privacy">

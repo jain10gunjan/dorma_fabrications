@@ -84,7 +84,7 @@ export default function Contact() {
     {
       icon: <Mail className="w-5 h-5" />,
       title: "Email",
-      details: ["info@dormafabrications.com", "projects@dormafabrications.com"],
+      details: ["info@domafabrications.com", "projects@domafabrications.com"],
       action: "Email Us"
     },
     {

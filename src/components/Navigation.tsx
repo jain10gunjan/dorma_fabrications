@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Settings2, Phone } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -23,9 +23,9 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" data-testid="link-home">
             <div className="flex items-center space-x-2">
-              <Settings2 className="w-8 h-8 text-primary" />
+              <img src="/logo2.png" alt="Doma Fabrications logo" className="w-24 h-16 object-contain" />
               <span className="text-2xl font-bold text-foreground">
-                Dorma Fabrications
+                Doma Fabrications
               </span>
             </div>
           </Link>
