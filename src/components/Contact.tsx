@@ -78,19 +78,23 @@ export default function Contact() {
     {
       icon: <Phone className="w-5 h-5" />,
       title: "Phone",
-      details: ["+1 (555) 123-4567", "+1 (555) 123-4568"],
+      details: ["+91 9826051620", "+91 9098324240", "+91 9111887856"],
       action: "Call Us"
     },
     {
       icon: <Mail className="w-5 h-5" />,
       title: "Email",
-      details: ["info@domafabricators.com", "projects@domafabricators.com"],
+      details: ["domafabricators@gmail.com"],
       action: "Email Us"
     },
     {
       icon: <MapPin className="w-5 h-5" />,
       title: "Location",
-      details: ["123 Industrial Drive", "Manufacturing District, ST 12345"],
+      details: [
+        "Plot No: 1 J, Kheda, Sagorekutti", 
+        "Pithampur Industrial Area, Sector-3", 
+        "Pithampur, Dhar (M.P) 454 775"
+      ],
       action: "Get Directions"
     },
     {
@@ -164,9 +168,9 @@ export default function Contact() {
                   variant="destructive" 
                   size="sm"
                   data-testid="button-emergency-contact"
-                  onClick={() => console.log('Emergency contact clicked')}
+                  onClick={() => window.open('tel:+919826051620')}
                 >
-                  Emergency: +1 (555) 999-9999
+                  Emergency: +91 9826051620
                 </Button>
               </CardContent>
             </Card>

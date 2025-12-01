@@ -1,11 +1,14 @@
 import { Card, CardHeader, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Wrench, Forklift, Building, TestTube } from "lucide-react";
+import { ArrowRight, Wrench, Forklift, Building, TestTube, Users, Shield, Sparkles } from "lucide-react";
 
-const pipingImage = "https://images.unsplash.com/photo-1697281679290-ad7be1b10682?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWFudWZhY3R1cmluZyUyMGZhYnJpY2F0aW9uc3xlbnwwfHwwfHx8MA%3D%3D";
-const equipmentImage = "https://images.unsplash.com/photo-1697281679290-ad7be1b10682?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWFudWZhY3R1cmluZyUyMGZhYnJpY2F0aW9uc3xlbnwwfHwwfHx8MA%3D%3D";
-const structuralImage = "https://images.unsplash.com/photo-1697281679290-ad7be1b10682?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bWFudWZhY3R1cmluZyUyMGZhYnJpY2F0aW9uc3xlbnwwfHwwfHx8MA%3D%3D";
+const pipingImage = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80";
+const tankImage = "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80";
+const equipmentImage = "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80";
+const structuralImage = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80";
+const insulationImage = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80";
+const sandblastingImage = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80";
 
 interface ServiceCardProps {
   title: string;
@@ -69,8 +72,8 @@ function ServiceCard({ title, description, image, icon, features }: ServiceCardP
 export default function Services() {
   const services = [
     {
-      title: "Steel Piping Systems",
-      description: "Precision fabrication and installation of industrial piping systems for various applications including chemical, pharmaceutical, and manufacturing industries.",
+      title: "Piping",
+      description: "With years of industry experience, we are offering Piping Projects. Piping services manufactured from high quality materials. Our Plant Piping Services is highly suitable for diverse industrial applications.",
       image: pipingImage,
       icon: <TestTube className="w-8 h-8" />,
       features: [
@@ -81,27 +84,75 @@ export default function Services() {
       ]
     },
     {
+      title: "Site-Tank Fabrication",
+      description: "We have mastered the art of Tank fabrication and continue to grow and evolve to meet the demands of a wide variety of industries and applications.",
+      image: tankImage,
+      icon: <Building className="w-8 h-8" />,
+      features: [
+        "100 KL to 500 KL Bulk Storage",
+        "M.S/S.S/FRP Lining",
+        "Tank farms",
+        "SS/MS tanks"
+      ]
+    },
+    {
       title: "Equipment Erection",
-      description: "Professional installation and erection of heavy industrial equipment with precision alignment and safety protocols.",
+      description: "These services can be availed from us at industry leading prices and can be customized according to the customer requirements. We are serving the customers with skilled, experienced engineers.",
       image: equipmentImage,
       icon: <Forklift className="w-8 h-8" />,
       features: [
         "Heavy machinery installation",
         "Precision alignment services",
-        "Forklift operations",
-        "Safety-first protocols"
+        "EOT cranes",
+        "Reactors & Chimneys"
       ]
     },
     {
-      title: "Heavy Structural Work",
-      description: "Design, fabrication, and erection of heavy steel structures for industrial facilities, bridges, and commercial buildings.",
+      title: "Heavy Structurals",
+      description: "We have the uniqueness of expanding our work beyond steel Buildings and undertaking fabrication work for various structural steel projects.",
       image: structuralImage,
       icon: <Building className="w-8 h-8" />,
       features: [
-        "Steel frame construction",
-        "Bridge fabrication",
-        "Industrial buildings",
-        "Structural modifications"
+        "Roof Trusses, Industrial Sheds",
+        "Column, Gantries",
+        "Machinery Structure",
+        "Working Platform, Pipe Racks"
+      ]
+    },
+    {
+      title: "Man Power Supply",
+      description: "Our organization is instrumental in providing the best Man Power Supply to our esteemed clients. In compliance with the specific requirements of clients, we provide man power for various industries.",
+      image: equipmentImage,
+      icon: <Users className="w-8 h-8" />,
+      features: [
+        "Skilled welders",
+        "Mechanical engineers",
+        "Project managers",
+        "Safety professionals"
+      ]
+    },
+    {
+      title: "Insulation",
+      description: "We provide bespoke solutions, offering clients looking for insulation services an end-to-end service to meet their thermal insulation requirements.",
+      image: insulationImage,
+      icon: <Shield className="w-8 h-8" />,
+      features: [
+        "Thermal insulation",
+        "Pipe insulation",
+        "Equipment insulation",
+        "Custom solutions"
+      ]
+    },
+    {
+      title: "Sand Blasting",
+      description: "We are instrumental in offering a wide assortment of Sand Blasting services to our clients. The service offered by us is executed by expert professionals utilizing advanced resources and amenities.",
+      image: sandblastingImage,
+      icon: <Sparkles className="w-8 h-8" />,
+      features: [
+        "Surface preparation",
+        "Rust removal",
+        "Paint stripping",
+        "Professional equipment"
       ]
     }
   ];
@@ -128,19 +179,20 @@ export default function Services() {
           ))}
         </div>
 
-        {/* Additional Services */}
-        <div className="bg-muted/50 rounded-xl p-8">
+        {/* Service Categories */}
+        <div className="bg-muted/50 rounded-xl p-8 mb-12">
           <div className="text-center mb-8">
-            <h3 className="text-2xl font-bold text-foreground mb-2">Additional Capabilities</h3>
-            <p className="text-muted-foreground">Specialized services to meet your unique requirements</p>
+            <h3 className="text-2xl font-bold text-foreground mb-2">Service Categories</h3>
+            <p className="text-muted-foreground">Comprehensive solutions for all your industrial needs</p>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
             {[
-              { icon: <Wrench className="w-6 h-6" />, title: "Maintenance Services", desc: "Annual maintenance & shutdowns" },
-              { icon: <Building className="w-6 h-6" />, title: "Site Fabrication", desc: "On-site tank & structure fabrication" },
-              { icon: <Forklift className="w-6 h-6" />, title: "Project Management", desc: "End-to-end project coordination" },
-              { icon: <TestTube className="w-6 h-6" />, title: "Quality Control", desc: "ISO certified quality assurance" }
+              { icon: <Building className="w-6 h-6" />, title: "New Projects", desc: "Complete project execution" },
+              { icon: <Forklift className="w-6 h-6" />, title: "Project Expansions", desc: "Plant expansion services" },
+              { icon: <Wrench className="w-6 h-6" />, title: "Annual Maintenance", desc: "Regular maintenance programs" },
+              { icon: <Shield className="w-6 h-6" />, title: "Shut Down Activities", desc: "Scheduled shutdown services" },
+              { icon: <TestTube className="w-6 h-6" />, title: "Site-Tank Fabrication", desc: "On-site fabrication" }
             ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4 text-primary">
@@ -150,6 +202,41 @@ export default function Services() {
                 <p className="text-sm text-muted-foreground">{item.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+
+        {/* Specialized Equipment */}
+        <div className="bg-card rounded-xl p-8 mb-12">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold text-foreground mb-2">Specialized Equipment & Structures</h3>
+            <p className="text-muted-foreground">We fabricate and erect specialized industrial equipment</p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <Card className="p-6 text-center hover-elevate">
+              <CardContent className="p-0">
+                <h4 className="font-semibold text-foreground mb-2">Tank Farms</h4>
+                <p className="text-sm text-muted-foreground">100 KL to 500 KL Bulk Storage, M.S/S.S/FRP Lining</p>
+              </CardContent>
+            </Card>
+            <Card className="p-6 text-center hover-elevate">
+              <CardContent className="p-0">
+                <h4 className="font-semibold text-foreground mb-2">Chimney & Ducting</h4>
+                <p className="text-sm text-muted-foreground">30 MTR to 60 MTR, Boiler & Furnace</p>
+              </CardContent>
+            </Card>
+            <Card className="p-6 text-center hover-elevate">
+              <CardContent className="p-0">
+                <h4 className="font-semibold text-foreground mb-2">Silos</h4>
+                <p className="text-sm text-muted-foreground">Bulk Storage, Flat/Conical Bottom, M.S/S.S/G.I</p>
+              </CardContent>
+            </Card>
+            <Card className="p-6 text-center hover-elevate">
+              <CardContent className="p-0">
+                <h4 className="font-semibold text-foreground mb-2">EOT Cranes</h4>
+                <p className="text-sm text-muted-foreground">Heavy lifting equipment, SWL: 15T</p>
+              </CardContent>
+            </Card>
           </div>
         </div>
 

@@ -36,38 +36,68 @@ export default function About() {
         <div className="text-center mb-16">
           <Badge variant="outline" className="mb-4">About Doma Fabricators</Badge>
           <h2 className="text-4xl font-bold text-foreground mb-4">
-            Two Decades of Engineering Excellence
+            14 Years of Engineering Excellence
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Since our founding, we have been dedicated to delivering superior 
-            fabrication solutions that meet the highest industry standards.
+            Professionally managed industrial fabrication company with over 15 years of proven experience 
+            in delivering high-quality solutions to meet the diverse needs of industries.
           </p>
         </div>
 
-        {/* Story Section */}
+        {/* Proprietor Section */}
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
           <div>
-            <h3 className="text-3xl font-bold text-foreground mb-6">Our Story</h3>
+            <h3 className="text-3xl font-bold text-foreground mb-6">Our Leadership</h3>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Doma Fabricators was established with a vision to become the 
-                leading provider of precision industrial fabrication services. 
-                Our journey began with a commitment to quality, safety, and 
-                customer satisfaction that continues to drive us today.
+                <strong className="text-foreground">Mr. Varghese K. A.</strong> is a visionary leader and proprietor of Doma Fabricators. 
+                With 14 years of experience in mechanical engineering and fabrication, he brings extensive expertise 
+                in mechanical fabrication, precision engineering, and an unwavering commitment to quality.
               </p>
               <p>
-                Over the years, we have built lasting relationships with leading 
-                companies in pharmaceutical, chemical, and manufacturing industries. 
-                Our reputation for excellence has earned us repeat contracts and 
-                long-term partnerships spanning over two decades.
-              </p>
-              <p>
-                Today, we continue to evolve and expand our capabilities while 
-                maintaining the core values that have made us a trusted partner 
-                in industrial fabrication.
+                Under his leadership, Doma Fabricators has built lasting relationships with leading companies 
+                in pharmaceutical, chemical, and manufacturing industries. His hands-on approach, mentorship, 
+                and focus on process improvement and new technologies have established Doma Fabricators as a 
+                trusted partner known for reliability, technical excellence, and client satisfaction.
               </p>
             </div>
-            
+          </div>
+          
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" 
+              alt="Mr. Varghese K. A., Proprietor of Doma Fabricators"
+              className="rounded-lg shadow-lg w-full"
+            />
+          </div>
+        </div>
+
+        {/* Company Story Section */}
+        <div className="mb-20">
+          <h3 className="text-3xl font-bold text-foreground mb-6">About Doma Fabricators</h3>
+          <div className="space-y-4 text-muted-foreground">
+            <p>
+              Doma Fabricators is a professionally managed industrial fabrication company with over 15 years 
+              of proven experience. We specialize in piping works, heavy structural fabrication, equipment erection, 
+              industrial maintenance, shed works, and roofing work, delivering high-quality solutions to meet 
+              the diverse needs of industries.
+            </p>
+            <p>
+              We provide end-to-end support for new projects and plant expansions, including heavy structure fabrication, 
+              precision piping, equipment erection, and roofing/shed construction. Our team maintains strict compliance 
+              with quality, safety, and timely delivery standards, making us a trusted partner for large-scale industrial projects. 
+              We also offer comprehensive maintenance services to optimize efficiency, minimize downtime, and extend equipment lifecycle.
+            </p>
+            <p>
+              Our dedicated in-house fabrication facilities enable us to manufacture and assemble specialized industrial equipment 
+              such as <strong className="text-foreground">tank farms, SS/MS tanks, EOT cranes, reactors, chimneys, silos</strong>, and more. 
+              We also have on-site fabrication capabilities for complex, customized installations.
+            </p>
+            <p>
+              At Doma Fabricators, we combine technical expertise, skilled manpower, and modern fabrication techniques to deliver 
+              solutions that create long-term value. Our commitment to safety, quality, and client satisfaction has established us 
+              as a dependable partner for leading companies.
+            </p>
             <div className="mt-8">
               <Button 
                 variant="outline"
@@ -78,14 +108,6 @@ export default function About() {
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </div>
-          </div>
-          
-          <div className="relative">
-            <img 
-              src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80" 
-              alt="Modern fabrication facility"
-              className="rounded-lg shadow-lg w-full"
-            />
           </div>
         </div>
 

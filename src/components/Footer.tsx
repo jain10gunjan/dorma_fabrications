@@ -34,7 +34,7 @@ export default function Footer() {
             </div>
             <p className="text-sm text-muted-foreground">
               Leading provider of precision industrial fabrication services with over 
-              20 years of experience in quality engineering solutions.
+              15 years of proven experience in quality engineering solutions.
             </p>
             <div className="flex space-x-2">
               <Button 
@@ -121,20 +121,20 @@ export default function Footer() {
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                 <div className="text-sm text-muted-foreground">
-                  <p>123 Industrial Drive</p>
-                  <p>Manufacturing District</p>
-                  <p>ST 12345</p>
+                  <p>Plot No: 1 J, Kheda, Sagorekutti</p>
+                  <p>Pithampur Industrial Area, Sector-3</p>
+                  <p>Pithampur, Dhar (M.P) 454 775</p>
                 </div>
               </div>
               
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-primary shrink-0" />
-                <span className="text-sm text-muted-foreground">+1 (555) 123-4567</span>
+                <span className="text-sm text-muted-foreground">+91 9826051620</span>
               </div>
               
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-primary shrink-0" />
-                <span className="text-sm text-muted-foreground">info@domafabricators.com</span>
+                <span className="text-sm text-muted-foreground">domafabricators@gmail.com</span>
               </div>
             </div>
 

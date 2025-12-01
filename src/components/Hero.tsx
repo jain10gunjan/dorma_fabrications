@@ -27,7 +27,7 @@ export default function Hero() {
             <p className="text-xl text-primary-foreground/90 mb-8 max-w-2xl">
               Doma Fabricators delivers uncompromising quality in industrial 
               steel fabrication, equipment erection, and structural engineering 
-              with over two decades of expertise.
+              with 14 years of proven excellence.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
@@ -66,8 +66,8 @@ export default function Hero() {
               </div>
               <div className="flex flex-col items-center lg:items-start">
                 <Award className="w-8 h-8 text-chart-2 mb-2" />
-                <h3 className="font-semibold text-primary-foreground mb-1">20+ Years</h3>
-                <p className="text-sm text-primary-foreground/80">Industry Experience</p>
+                <h3 className="font-semibold text-primary-foreground mb-1">14 Years</h3>
+                <p className="text-sm text-primary-foreground/80">Of Excellence</p>
               </div>
             </div>
           </div>
